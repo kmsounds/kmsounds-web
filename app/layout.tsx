@@ -5,22 +5,21 @@ import SeoSchema from "@/components/SeoSchema";
 
 export const metadata: Metadata = {
   title: {
-    default: "K.M SOUNDS Hanwella | Pro Audio Solutions",
-    template: "%s | K.M SOUNDS"
-
+    default: "K.M Sounds Pro Audio Solutions",
+    template: "%s | K.M Sounds Pro Audio Solutions",
   },
 
   other: {
     google: "notranslate",
   },
-  
-manifest: "/manifest.json",
- 
-  description: "K.M SOUNDS Hanwella - Premier manufacturer and supplier of Pro Audio Equipment in Sri Lanka. SRX & RCF Box, Subwoofer Bins, Tops, Amplifiers, Mixers, DJ Lights, Stands, Mic & Pro Cables.",
+
+  manifest: "/manifest.json",
+
+  description:
+    "K.M Sounds Pro Audio Solutions - Premier manufacturer and supplier of Pro Audio Equipment in Sri Lanka. SRX & RCF Box, Subwoofer Bins, Tops, Amplifiers, Mixers, DJ Lights, Stands, Mic & Pro Cables.",
   keywords: [
-    
     // Brand & Location
-    "KM Sounds Hanwella",
+    "K.M Sounds Pro Audio Solutions",
     "Km Sounds",
     "K.M SOUNDS",
     "Audio Store Hanwella",
@@ -30,7 +29,7 @@ manifest: "/manifest.json",
 
     // Speaker Box & Cabinets
     "Speaker Cabinets",
-    "Speaker Speaker Box Sri Lanka",
+    "Speaker Box Sri Lanka",
     "Buffel",
     "Bin",
     "Top",
@@ -79,20 +78,21 @@ manifest: "/manifest.json",
     "Mic",
     "Mic stands",
     "Amp Rack",
-    "Sound System Accessories Sri Lanka"
+    "Sound System Accessories Sri Lanka",
   ],
-  authors: [{ name: "K.M SOUNDS" }],
+  authors: [{ name: "K.M Sounds Pro Audio Solutions" }],
   openGraph: {
-    title: "K.M SOUNDS Hanwella | Feel the Power Hear The Quality",
-    description: "High-Performance Speaker Box , RCF Bins & Tops, Power Amps, DJ Equipment & Pro Audio Accessories in Sri Lanka.",
+    title: "K.M Sounds Pro Audio Solutions | Feel the Power, Hear the Quality",
+    description:
+      "High-Performance Speaker Boxes, RCF Bins & Tops, Power Amps, DJ Equipment & Pro Audio Accessories in Sri Lanka.",
     url: "https://kmsounds.com",
-    siteName: "K.M SOUNDS",
+    siteName: "K.M Sounds Pro Audio Solutions",
     images: [
       {
         url: "https://kmsounds.com/og-main/og-main.jpeg",
         width: 1200,
         height: 630,
-        alt: "K.M Sounds Hanwella Pro Audio Equipment",
+        alt: "K.M Sounds Pro Audio Solutions Equipment",
       },
     ],
     locale: "en_US",
@@ -100,8 +100,9 @@ manifest: "/manifest.json",
   },
   twitter: {
     card: "summary_large_image",
-    title: "K.M SOUNDS HANWELLA | PRO AUDIO SOLUTIONS",
-    description: "High-Performance Speaker Box , RCF Bins & Tops, Power Amps, DJ Equipment & Pro Audio Accessories in Sri Lanka.",
+    title: "K.M Sounds Pro Audio Solutions",
+    description:
+      "High-Performance Speaker Boxes, RCF Bins & Tops, Power Amps, DJ Equipment & Pro Audio Accessories in Sri Lanka.",
     images: ["https://kmsounds.com/og-main/og-main.jpeg"],
   },
   robots: {
