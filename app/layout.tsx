@@ -2,6 +2,8 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import SocialFloatingMenu from "@/components/SocialFloatingMenu";
 import SeoSchema from "@/components/SeoSchema";
+import FestiveOverlay from "@/components/FestiveOverlay";
+
 
 export const metadata: Metadata = {
   title: {
@@ -131,6 +133,7 @@ export default function RootLayout({
       <body className="antialiased bg-slate-950 text-slate-100 selection:bg-cyan-500">
         {children}
         <SocialFloatingMenu />
+        <FestiveOverlay/>
       </body>
     </html>
   );
