@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { EffectCube, Autoplay, Pagination } from "swiper/modules";
 import Link from 'next/link';
+import DiscountPromoBanner from "./DiscountPromoBanner";
 
 // Swiper Styles
 import "swiper/css";
@@ -126,6 +127,8 @@ export default function HeroAndFilter({
           ))}
         </div>
       </section>
+
+      <DiscountPromoBanner />
 
       {/* 3. Product Search & Filter Bar */}
       <div className="bg-slate-900/60 backdrop-blur-md p-4 rounded-2xl border border-slate-800 my-6 flex flex-wrap gap-4 items-center justify-between">

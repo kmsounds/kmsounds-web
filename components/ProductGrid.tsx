@@ -1,7 +1,6 @@
 "use client";
 import React, { useState } from "react";
 import { motion } from "framer-motion";
-import DiscountPromoBanner from "./DiscountPromoBanner";
 
 interface ProductGridProps {
   filteredProducts: any[];
@@ -49,7 +48,6 @@ export default function ProductGrid({
 
   return (
     <section className="py-4">
-      <DiscountPromoBanner />
       <div className="grid grid-cols-2 gap-3 sm:gap-6 md:grid-cols-3 lg:grid-cols-4">
         {visibleProducts.map((p) => {
           const imgUrl = getProductImage(p);
