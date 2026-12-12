@@ -4,7 +4,6 @@ import SocialFloatingMenu from "@/components/SocialFloatingMenu";
 import SeoSchema from "@/components/SeoSchema";
 import FestiveOverlay from "@/components/FestiveOverlay";
 
-
 export const metadata: Metadata = {
   title: {
     default: "K.M Sounds Pro Audio Solutions",
